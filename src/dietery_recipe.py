@@ -1,9 +1,9 @@
-import typing
+from typing import Optional
 from .recipe import Recipe
 from .ingredient import Ingredient
 
 class DietaryRecipe(Recipe):
-    def __init__(self, title: str, diet_type: str, ingredients: typing.List[Ingredient] = None):
+    def __init__(self, title: str, diet_type: str, ingredients: Optional[list[Ingredient]] = None):
         super().__init__(title, ingredients)
         self.diet_type = diet_type
     
